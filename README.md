@@ -36,22 +36,22 @@ Worked on the numerical simulation of projectile impact and penetration into alu
 
 * Demonstrated close agreement between the developed numerical model and the reference research results.
 
-#### <img width="571" height="384" alt="WhatsApp Image 2026-07-10 at 13 21 21" src="https://github.com/user-attachments/assets/e5a44a1b-ce7d-4a9d-b138-5e526b7b568b" /><img width="569" height="379" alt="WhatsApp Image 2026-07-10 at 13 18 59" src="https://github.com/user-attachments/assets/64dcc492-1310-4174-a2f4-ae02ad0b2c7e" />
-
-<img width="599" height="380" alt="WhatsApp Image 2026-07-10 at 13 22 00" src="https://github.com/user-attachments/assets/5a710bac-b5b1-403c-b117-126f865090d8" />
 Simulation / CAD Model
 
-### 📸<img width="1014" height="389" alt="WhatsApp Image 2026-07-10 at 13 50 57" src="https://github.com/user-attachments/assets/6c2c91c2-8f0c-4cf0-b424-57bbdee650a7" />
+
+<img width="571" height="384" alt="WhatsApp Image 2026-07-10 at 13 21 21" src="https://github.com/user-attachments/assets/e5a44a1b-ce7d-4a9d-b138-5e526b7b568b" /><img width="569" height="379" alt="WhatsApp Image 2026-07-10 at 13 18 59" src="https://github.com/user-attachments/assets/64dcc492-1310-4174-a2f4-ae02ad0b2c7e" />
+
+<img width="599" height="380" alt="WhatsApp Image 2026-07-10 at 13 22 00" src="https://github.com/user-attachments/assets/5a710bac-b5b1-403c-b117-126f865090d8" />
+
+Visuals & Results
+<img width="1014" height="389" alt="WhatsApp Image 2026-07-10 at 13 50 57" src="https://github.com/user-attachments/assets/6c2c91c2-8f0c-4cf0-b424-57bbdee650a7" />
 <img width="656" height="385" alt="WhatsApp Image 2026-07-10 at 13 20 36" src="https://github.com/user-attachments/assets/f4371435-cace-4515-911d-4f9741f37ed9" />
- Visuals & Results
  
- ####<img width="1013" height="381" alt="WhatsApp Image 2026-07-10 at 13 51 31" src="https://github.com/user-attachments/assets/d27467f4-d355-4512-8c71-0ba5a253262c" />
+Plots 
+ <img width="1013" height="381" alt="WhatsApp Image 2026-07-10 at 13 51 31" src="https://github.com/user-attachments/assets/d27467f4-d355-4512-8c71-0ba5a253262c" />
 <img width="1018" height="377" alt="WhatsApp Image 2026-07-10 at 13 51 52" src="https://github.com/user-attachments/assets/1151b561-bc68-4325-a179-2b4cdc3f622a" />
-Plots
 
-
-####<img width="1080" height="1338" alt="WhatsApp Image 2026-09-26 at 14 24 17" src="https://github.com/user-attachments/assets/2cf4d362-ee0c-437f-a85c-a9987b966800" />
- <img width="900" height="1600" alt="WhatsApp Image 2026-09-26 at 14 24 17 (1)" src="https://github.com/user-attachments/assets/dc7b1fa9-abf0-41e3-9960-a85682920480" />
 Final Report and Internship Certificate
+<img width="1080" height="1338" alt="WhatsApp Image 2026-09-26 at 14 24 17" src="https://github.com/user-attachments/assets/2cf4d362-ee0c-437f-a85c-a9987b966800" />
+ <img width="900" height="1600" alt="WhatsApp Image 2026-09-26 at 14 24 17 (1)" src="https://github.com/user-attachments/assets/dc7b1fa9-abf0-41e3-9960-a85682920480" />
 
-* Internship completion certificate – MNNIT Allahabad, 2026
